@@ -12,5 +12,5 @@
   <text x="60" y="532" font-size="52" font-weight="800" fill="#ffffff">mikrofirmy:</text>
   <text x="60" y="594" font-size="52" font-weight="800" fill="#ffffff">tygodniowy</text>
   <rect x="60" y="686" width="180" height="56" rx="28" fill="#ffffff" opacity="0.92"/>
-  <text x="150" y="723" font-size="30" font-weight="800" text-anchor="middle" fill="#111827">49 zł</text>
+  <text x="150" y="723" font-size="30" font-weight="800" text-anchor="middle" fill="#111827">39 zł</text>
 </svg>
