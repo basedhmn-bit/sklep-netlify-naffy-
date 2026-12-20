@@ -1,0 +1,82 @@
+{
+  "site": {
+    "name": "MikroAI Studio",
+    "tagline": "Automatyzacje i AI dla mikrofirm — mniej arkuszy, więcej czasu na klientów",
+    "description": "E-booki, kursy i gotowe przepływy Make/n8n, które automatyzują faktury, maile i raporty w jednoosobowej działalności. Płatności i dostawa plików obsługiwane przez naffy.",
+    "email": "kontakt@mikroai.studio"
+  },
+  "categories": [
+    { "id": "e-booki", "label": "E-booki" },
+    { "id": "kursy", "label": "Kursy i przepływy" },
+    { "id": "szablony", "label": "Szablony i prompty" },
+    { "id": "konsultacje", "label": "Wdrożenia 1:1" }
+  ],
+  "products": [
+    {
+      "slug": "prompt-pack-mikrofirma",
+      "title": "50 promptów dla mikrofirmy",
+      "category": "szablony",
+      "price": 39,
+      "badge": "Start",
+      "description": "Gotowe prompty do maili, ofert, faktur i opisów produktów — wklejaj i działaj. Instrukcja w PDF + pliki edytowalne.",
+      "coverFrom": "#f59e0b",
+      "coverTo": "#ef4444",
+      "naffyUrl": "https://naffy.io/WKLEJ-LINK-DO PRODUKTU"
+    },
+    {
+      "slug": "ai-dla-mikrofirmu",
+      "title": "AI dla mikrofirmy: 7 procesów bez arkuszy",
+      "category": "e-booki",
+      "price": 79,
+      "badge": "Bestseller",
+      "description": "E-book z workbookiem: triage skrzynki, follow-upy do klienta, obsługa faktur i raporty — krok po kroku, bez programowania.",
+      "coverFrom": "#6d28d9",
+      "coverTo": "#db2777",
+      "naffyUrl": "https://naffy.io/WKLEJ-LINK-DO PRODUKTU"
+    },
+    {
+      "slug": "make-od-zera",
+      "title": "Make od zera: automatyzacje faktur, maili i raportów",
+      "category": "kursy",
+      "price": 199,
+      "badge": "Kurs",
+      "description": "Mini-kurs wideo + 5 gotowych przepływów do skopiowania: faktura z maila do księgowości, lead z formularza do CRM, poniedziałkowy raport sprzedaży.",
+      "coverFrom": "#0ea5e9",
+      "coverTo": "#22d3ee",
+      "naffyUrl": "https://naffy.io/WKLEJ-LINK-DO PRODUKTU"
+    },
+    {
+      "slug": "n8n-fakturowanie",
+      "title": "Przepływ n8n: obsługa faktur bez ręcznego przepisywania",
+      "category": "kursy",
+      "price": 149,
+      "badge": null,
+      "description": "Gotowy workflow + instrukcja wdrożenia na własnym serwerze (VPS 30–50 zł/mies.): odczyt faktury z maila, opis, wysyłka do księgowości.",
+      "coverFrom": "#059669",
+      "coverTo": "#84cc16",
+      "naffyUrl": "https://naffy.io/WKLEJ-LINK-DO PRODUKTU"
+    },
+    {
+      "slug": "wdrozenie-1-1",
+      "title": "Wdrożenie automatyzacji 1:1 (60 min + nagranie)",
+      "category": "konsultacje",
+      "price": 249,
+      "badge": "Premium",
+      "description": "Żywa rozmowa + nagranie: dobieramy 1 proces do automatyzacji, konfigurujemy razem i zostawiasz działający przepływ.",
+      "coverFrom": "#334155",
+      "coverTo": "#64748b",
+      "naffyUrl": "https://naffy.io/WKLEJ-LINK-DO PRODUKTU"
+    },
+    {
+      "slug": "planer-mikrofirmowy",
+      "title": "Planer mikrofirmy: tygodniowy system zadań (PDF + Notion)",
+      "category": "szablony",
+      "price": 49,
+      "badge": null,
+      "description": "Tygodniowy planer + szablon Notion do śledzenia leadów, terminów płatności i powtarzalnych zadań — edytowalny od razu.",
+      "coverFrom": "#7c3aed",
+      "coverTo": "#2563eb",
+      "naffyUrl": "https://naffy.io/WKLEJ-LINK-DO PRODUKTU"
+    }
+  ]
+}

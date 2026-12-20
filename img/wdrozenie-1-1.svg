@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="g-wdrozenie-1-1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#g-wdrozenie-1-1)"/>
+  <circle cx="500" cy="120" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="90" cy="640" r="140" fill="#000000" opacity="0.15"/>
+  <text x="60" y="470" font-size="52" font-weight="800" fill="#ffffff">Wdrożenie</text>
+  <text x="60" y="532" font-size="52" font-weight="800" fill="#ffffff">automatyzacji</text>
+  <text x="60" y="594" font-size="52" font-weight="800" fill="#ffffff">1:1</text>
+  <rect x="60" y="686" width="180" height="56" rx="28" fill="#ffffff" opacity="0.92"/>
+  <text x="150" y="723" font-size="30" font-weight="800" text-anchor="middle" fill="#111827">249 zł</text>
+</svg>

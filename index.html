@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyfrowa Manufaktura — sklep z produktami cyfrowymi</title>
+  <meta name="description" content="E-booki, kursy online, szablony i konsultacje. Płatności i dostawa obsługiwane przez naffy." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" id="site-name">Twój sklep</a>
+      <nav class="cat-nav" id="cat-nav" aria-label="Kategorie"></nav>
+      <a class="btn btn-small" href="#produkty">Zobacz produkty</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <h1 id="site-tagline">Produkty cyfrowe, które oszczędzają Twój czas</h1>
+        <p id="site-description"></p>
+        <div class="hero-cta">
+          <a class="btn" href="#produkty">Przeglądaj ofertę</a>
+          <span class="hero-note">Natychmiastowa dostawa plików · płatności BLIK i karta · obsługa: naffy</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="produkty" class="wrap">
+      <!-- Selekty kategorii są generowane przez js/app.js z data/products.json -->
+      <noscript><p>Włącz JavaScript, aby zobaczyć katalog produktów.</p></noscript>
+    </section>
+
+    <section class="trust wrap">
+      <h2>Dlaczego kupować u nas?</h2>
+      <ul class="trust-grid">
+        <li><strong>⚡ Natychmiastowa dostawa</strong><span>Plik trafia do Ciebie mailowo zaraz po opłaceniu.</span></li>
+        <li><strong>💳 Płatności bez umów</strong><span>BLIK, karta i szybkie płatności online — obsługa przez naffy.</span></li>
+        <li><strong>🔒 Bezpieczna transakcja</strong><span>Cały proces płatności i dostawy przejmuje platforma naffy.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p id="footer-name"></p>
+      <p><a id="footer-email" href="#"></a></p>
+      <p class="fineprint">Płatności i dostawa produktów cyfrowych obsługiwane przez <a href="https://www.naffy.io/pl" rel="noopener">naffy</a>. Strona hostowana na <a href="https://www.netlify.com" rel="noopener">Netlify</a>.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Netlify: buduje okładki SVG z danych produktu i publikuje stronę jako statyczną.
+[build]
+  command = "node scripts/make-covers.mjs"
+  publish = "."
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="g-ai-dla-mikrofirmu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#g-ai-dla-mikrofirmu)"/>
+  <circle cx="500" cy="120" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="90" cy="640" r="140" fill="#000000" opacity="0.15"/>
+  <text x="60" y="470" font-size="52" font-weight="800" fill="#ffffff">AI dla</text>
+  <text x="60" y="532" font-size="52" font-weight="800" fill="#ffffff">mikrofirmy: 7</text>
+  <text x="60" y="594" font-size="52" font-weight="800" fill="#ffffff">procesów</text>
+  <rect x="60" y="686" width="180" height="56" rx="28" fill="#ffffff" opacity="0.92"/>
+  <text x="150" y="723" font-size="30" font-weight="800" text-anchor="middle" fill="#111827">79 zł</text>
+</svg>
